@@ -1,0 +1,4 @@
+*.app/
+.DS_Store
+main-before-previews.m
+preview-check/
