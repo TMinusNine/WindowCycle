@@ -53,3 +53,7 @@ WindowCycle makes no network connections.
 ## Uninstall
 
 Turn off **Open at Login**, choose **Quit WindowCycle**, and delete `/Applications/WindowCycle.app`.
+
+## License
+
+[MIT](LICENSE)
